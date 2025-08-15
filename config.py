@@ -1,3 +1,7 @@
+# ADS1298R SPI Configurator
+# By AHMED MJADI
+# 2025
+
 import tkinter as tk
 from tkinter import ttk
 
